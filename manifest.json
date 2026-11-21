@@ -1,17 +1,13 @@
 {
-  "version": "2.2.0",
+  "version": "2.3.0",
   "changelog": [
-    "1. Tambahan system joint dan multi path pada foundation Builder",
-    "2. Tambahan system joint dan multi path pada half-foundation Builder",
-    "3. Tambahan system joint dan multi path pada beam Builder",
-    "4. Pembacaan volume struktur baja IWF, H-Beam, CNP, UNP dalam satuan berat (Kg) pada Quantity Calculation",
-    "5. Pembacaan volume rangka atap baja ringan dalam satuan luas (M2) pada Quantity Calculation",
-    "6. Pembacaan volume rangka atap kayu dalam satuan volume (M3) pada Quantity Calculation",
-    "7. Tambahan parameter elevasi dan multi profile pada Ceiling Builder untuk membedakan dimensi profile pada arah X dan arah Y",
-    "8. Perbaikan preview model pada Foundation Builder, Half-Foundation Builder, dan Beam Builder",
-    "9. Tambahan system joint dan multi path pada Wall Builder"
+    "1. Perbaikan Pembacaan Volume Satuan dan Volume Total",
+    "2. Tambahan Fitur Update Pada Steel Builder",
+    "3. Tambahan Parameter Anchor Otomatis Pada Steel Builder",
+    "4. Pembacaan volume Anchor dalam satuan berat (Kg) pada Quantity Calculation",
+    "5. Penyesuaian Steel Plate pada bidang vertikal dan horisontal"
   ],
-  "download_url": "https://github.com/Anzia-Studio-Tech/Anzia-Structure-Builder-Update/releases/download/v2.2.0/anzia_structure_builder_v2_2_0.rbz",
+  "download_url": "https://github.com/Anzia-Studio-Tech/Anzia-Structure-Builder-Update/releases/download/v2.3.0/anzia_structure_builder_v2_3_0.rbz",
   "min_sketchup_version": "2021"
 }
 
