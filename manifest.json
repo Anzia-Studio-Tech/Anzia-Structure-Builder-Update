@@ -1,13 +1,13 @@
 {
-  "version": "2.3.0",
+  "version": "2.4.0",
   "changelog": [
-    "1. Perbaikan Pembacaan Volume Satuan dan Volume Total",
-    "2. Tambahan Fitur Update Pada Steel Builder",
-    "3. Tambahan Parameter Anchor Otomatis Pada Steel Builder",
-    "4. Pembacaan volume Anchor dalam satuan berat (Kg) pada Quantity Calculation",
-    "5. Penyesuaian Steel Plate pada bidang vertikal dan horisontal"
+    "1. Tambahan Fitur build on vertex pada footing builder dan column builder",
+    "2. perbaikan system solid joint dan butt joint pada object wall plaster",
+    "3. Perbaikan preview build pada slab builder dan wall builder",
+    "4. Perbaikan bug build pada foundation builder dan half foundation builder",
+    "5. rebuild tampilan style dan tema warna plugin"
   ],
-  "download_url": "https://github.com/Anzia-Studio-Tech/Anzia-Structure-Builder-Update/releases/download/v2.3.0/anzia_structure_builder_v2_3_0.rbz",
+  "download_url": "https://github.com/Anzia-Studio-Tech/Anzia-Structure-Builder-Update/releases/download/v2.4.0/anzia_structure_builder_v2_4_0.rbz",
   "min_sketchup_version": "2021"
 }
 
